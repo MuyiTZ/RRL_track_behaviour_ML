@@ -1,10 +1,10 @@
 # RRL_track_behaviour_ML
 
-Apply the frozen HAP1-H2B Anchor Core 2 reference to the seven behaviour-coordinate CSVs produced by compatible SMol-FIESTA. This inference distribution includes all four fitted models, calibration data, preprocessing code, a synthetic example, tests and an installation guide.
+Apply the frozen existing reference to the seven behaviour-coordinate CSVs produced by compatible SMol-FIESTA. This inference distribution includes all four fitted models, calibration data, preprocessing code, a synthetic example, tests and an installation guide.
 
 ## Install into your existing smol_env
 
-Use Anaconda PowerShell Prompt. No new virtual environment is required.
+Use Anaconda PowerShell Prompt. No new virtual environment is required unless SMOL_env is not create.
 
 ```powershell
 conda activate smol_env
